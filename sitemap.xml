@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+n                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  <url>
+    <loc>https://labor-saving.vn/</loc>
+    <lastmod>2026-07-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://labor-saving.vn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://labor-saving.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://labor-saving.com/"/>
+    <image:image>
+      <image:loc>https://labor-saving.vn/images/pneumatic-manipulator.jpg</image:loc>
+      <image:title>Máy Trợ Lực Khí Nén - Pneumatic Manipulator</image:title>
+      <image:caption>Thiết bị nâng hạ công thái học tải trọng 70kg, nhập khẩu từ Trung Quốc</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://labor-saving.vn/images/balance-arm.jpg</image:loc>
+      <image:title>Cánh Tay Cân Bằng Trọng Lực - Zero-Gravity Balance Arm</image:title>
+      <image:caption>Cánh tay cân bằng dòng LS50/LS70 cho lắp ráp và hàn công nghiệp</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://labor-saving.vn/images/product-showcase.jpg</image:loc>
+      <image:title>LABOR-SAVING Thiết Bị Nâng Hạ Công Nghiệp</image:title>
+      <image:caption>Máy trợ lực khí nén trong triển lãm công nghiệp</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://labor-saving.vn/images/custom-solution.jpg</image:loc>
+      <image:title>Giải Pháp Tùy Chỉnh Từ LABOR-SAVING</image:title>
+      <image:caption>Tư vấn và demo thiết bị nâng hạ tại triển lãm</image:caption>
+    </image:image>
+  </url>
+</urlset>

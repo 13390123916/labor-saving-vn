@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://labor-saving.vn/sitemap.xml
+
+# Cốc Cốc (Vietnam)
+User-agent: Coccocbot
+Allow: /
+Crawl-delay: 1
+
+# Cốc Cốc Image
+User-agent: Coccocbot-image
+Allow: /
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+Host: https://labor-saving.vn
